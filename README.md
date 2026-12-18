@@ -42,3 +42,8 @@ The script starts a local HTTP `CONNECT` proxy stub and runs Node.js `fetch()` a
 ### Expected result
 
 `runL7Proxy` injects valid `http://` proxy URLs (`http_proxy`, `https_proxy`, `HTTP_PROXY`, `HTTPS_PROXY`) and `NODE_USE_ENV_PROXY=1`, so Node.js `fetch()` routes allowed HTTPS hosts through the L7 proxy.
+
+## Fix
+
+- Fork issue: https://github.com/Hebilicious/mcp-gateway/issues/1
+- Fork PR: https://github.com/Hebilicious/mcp-gateway/pull/2
