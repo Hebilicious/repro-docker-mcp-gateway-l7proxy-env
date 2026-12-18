@@ -45,5 +45,5 @@ The script starts a local HTTP `CONNECT` proxy stub and runs Node.js `fetch()` a
 
 ## Fix
 
-- Fork issue: https://github.com/Hebilicious/mcp-gateway/issues/1
-- Fork PR: https://github.com/Hebilicious/mcp-gateway/pull/2
+- Fork issue: https://github.com/Hebilicious/docker-mcp-gateway/issues/1
+- Fork PR: https://github.com/Hebilicious/docker-mcp-gateway/pull/2
